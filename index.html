@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ШАУРМА №1 — самая сочная шаурма в городе</title>
+  <meta name="description" content="Шаурма №1 — готовим при вас за 5 минут. Сочная курица на гриле, свежие овощи, фирменный соус.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌯</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__mark">🌯</span>
+      ШАУРМА&nbsp;<span>№1</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#menu">Меню</a>
+      <a href="#about">О нас</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="cart-btn" id="cartBtn">
+        🛒 <span class="cart-btn__text">Заказ</span>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+      <a href="#contacts" class="btn btn--primary">Заказать</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <div class="eyebrow">🔥 Готовим при вас • 5 минут</div>
+      <h1>Шаурма,<br>от которой<br><span class="grad">сходят с ума</span></h1>
+      <p>Сочная курица на гриле, хрустящие овощи и наш фирменный чесночный соус — всё в тонком поджаренном лаваше.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">Смотреть меню →</a>
+        <a href="#contacts" class="btn btn--ghost">Как добраться</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <div class="stat__num">12<span>к+</span></div>
+          <div class="stat__label">довольных гостей</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">4.9<span>★</span></div>
+          <div class="stat__label">средняя оценка</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">5<span> мин</span></div>
+          <div class="stat__label">и заказ готов</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__art">
+      <div class="hero__glow"></div>
+      <div class="hero__ring"></div>
+      <div class="hero__emoji">🌯</div>
+      <div class="chip">🌿 Свежие овощи</div>
+      <div class="chip">🔥 Гриль <b>на угле</b></div>
+      <div class="chip">🚀 Доставка <b>30 мин</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="section section--soft" id="menu">
+  <div class="container">
+    <div class="head reveal">
+      <div class="head__tag">Наше меню</div>
+      <h2>Выбирай свою</h2>
+      <p>Каждую шаурму собираем вручную из свежих продуктов. Соус — по секретному рецепту шефа.</p>
+    </div>
+
+    <div class="menu-grid">
+      <article class="card reveal">
+        <div class="card__img">🌯<span class="card__badge">Хит</span></div>
+        <div class="card__body">
+          <h3>Классическая</h3>
+          <p>Курица на гриле, капуста, огурец, помидор, фирменный чесночный соус</p>
+          <div class="card__footer">
+            <div class="price">250 <small>₽</small></div>
+            <button class="btn btn--primary btn--small" data-add="Классическая шаурма">В заказ</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__img">🔥<span class="card__badge">Острая</span></div>
+        <div class="card__body">
+          <h3>Огненная</h3>
+          <p>Курица, халапеньо, острый соус чили, лук, свежая зелень</p>
+          <div class="card__footer">
+            <div class="price">280 <small>₽</small></div>
+            <button class="btn btn--primary btn--small" data-add="Огненная шаурма">В заказ</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__img">🥙</div>
+        <div class="card__body">
+          <h3>Люля-кебаб</h3>
+          <p>Сочный люля из баранины, овощи, соус на основе йогурта и мяты</p>
+          <div class="card__footer">
+            <div class="price">320 <small>₽</small></div>
+            <button class="btn btn--primary btn--small" data-add="Шаурма люля-кебаб">В заказ</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__img">🧀</div>
+        <div class="card__body">
+          <h3>Сырная</h3>
+          <p>Курица, два вида сыра, помидоры черри, нежный сливочный соус</p>
+          <div class="card__footer">
+            <div class="price">300 <small>₽</small></div>
+            <button class="btn btn--primary btn--small" data-add="Сырная шаурма">В заказ</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__img">🍟</div>
+        <div class="card__body">
+          <h3>Картофель фри</h3>
+          <p>Хрустящий картофель с морской солью и соусом на выбор</p>
+          <div class="card__footer">
+            <div class="price">120 <small>₽</small></div>
+            <button class="btn btn--primary btn--small" data-add="Картофель фри">В заказ</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__img">🥤</div>
+        <div class="card__body">
+          <h3>Напитки</h3>
+          <p>Домашний лимонад, кола, айран, морс — всё ледяное</p>
+          <div class="card__footer">
+            <div class="price">80 <small>₽</small></div>
+            <button class="btn btn--primary btn--small" data-add="Напиток">В заказ</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="head reveal">
+      <div class="head__tag">Почему мы</div>
+      <h2>Делаем как для себя</h2>
+      <p>Никаких заготовок из вчерашнего дня. Только то, что приготовили прямо сейчас.</p>
+    </div>
+
+    <div class="features">
+      <div class="feature reveal">
+        <div class="feature__icon">🔥</div>
+        <h3>Мясо на углях</h3>
+        <p>Маринуем курицу 12 часов в специях и готовим на открытом огне — получается сочно и ароматно.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature__icon">🌿</div>
+        <h3>Свежее каждый день</h3>
+        <p>Овощи и зелень привозят каждое утро от местных фермеров. Ничего не залёживается.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature__icon">⚡</div>
+        <h3>5 минут — и готово</h3>
+        <p>Собираем заказ при вас, ничего не разогреваем. Забирайте горячим или ждите курьера.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature__icon">💛</div>
+        <h3>Фирменный соус</h3>
+        <p>Секретный чесночный соус, который мы делаем сами каждый день по рецепту шефа.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section section--soft" id="reviews">
+  <div class="container">
+    <div class="head reveal">
+      <div class="head__tag">Отзывы</div>
+      <h2>Что говорят гости</h2>
+      <p>Более 1200 отзывов на картах и в соцсетях. Средняя оценка — 4.9 из 5.</p>
+    </div>
+
+    <div class="reviews">
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Лучшая шаурма в районе, без преувеличения. Мясо реально сочное, а не сухое, и соуса не жалеют. Хожу каждую неделю!»</p>
+        <div class="review__author">
+          <div class="avatar">А</div>
+          <div><b>Алексей М.</b><span>постоянный гость</span></div>
+        </div>
+      </div>
+
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Заказала доставку на работу — привезли за 25 минут, всё горячее. Огненная просто бомба, буду брать ещё!»</p>
+        <div class="review__author">
+          <div class="avatar">М</div>
+          <div><b>Мария К.</b><span>заказывает доставку</span></div>
+        </div>
+      </div>
+
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Порции огромные, цена адекватная. Ребята работают быстро даже в час пик. Сырная — мой фаворит.»</p>
+        <div class="review__author">
+          <div class="avatar">Д</div>
+          <div><b>Дмитрий С.</b><span>гость с 2021 года</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTS ================= -->
+<section class="section" id="contacts">
+  <div class="container">
+    <div class="head reveal">
+      <div class="head__tag">Контакты</div>
+      <h2>Заходите в гости</h2>
+      <p>Мы работаем каждый день без выходных. Приходите или заказывайте доставку.</p>
+    </div>
+
+    <div class="contacts">
+      <div class="info reveal">
+        <div class="info-row">
+          <div class="info-row__icon">📍</div>
+          <div><b>Адрес</b><span>ул. Вкусная, 15, ТЦ «Аппетит», 1 этаж</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-row__icon">🕒</div>
+          <div><b>Режим работы</b><span>Каждый день с 10:00 до 23:00</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-row__icon">📞</div>
+          <div><b>Телефон</b><span>+7 (999) 123-45-67</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-row__icon">🚀</div>
+          <div><b>Доставка</b><span>По городу — от 30 минут, бесплатно от 900 ₽</span></div>
+        </div>
+      </div>
+
+      <div class="map reveal">
+        <div>
+          <div class="map__pin">📍</div>
+          <h3>ул. Вкусная, 15</h3>
+          <p>ТЦ «Аппетит», 1 этаж — ищите большую вывеску с шаурмой 🌯</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="container">
+  <div class="cta reveal">
+    <h2>Голоден? Мы уже<br>разогреваем гриль 🔥</h2>
+    <p>Позвоните — и через 5 минут ваша шаурма будет готова. Или закажите доставку прямо сейчас.</p>
+    <div class="cta__actions">
+      <a href="tel:+79991234567" class="btn btn--primary">📞 Позвонить</a>
+      <a href="#menu" class="btn btn--ghost">Выбрать шаурму</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">🌯</span>
+        ШАУРМА&nbsp;<span>№1</span>
+      </a>
+      <nav class="footer__links">
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+      </nav>
+    </div>
+    <div class="footer__copy">
+      © <span id="year"></span> Шаурма №1. Сделано с любовью и чесночным соусом.
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
